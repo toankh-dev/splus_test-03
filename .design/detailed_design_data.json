@@ -1,0 +1,126 @@
+{
+  "class_design": {
+    "class_diagram": [
+      "@startuml",
+      "",
+      "",
+      "class Testing {",
+      "  + run(): str",
+      "}",
+      "",
+      "class Debugging {",
+      "  + run(): str",
+      "}",
+      "",
+      "class MockTest {",
+      "  + run(): str",
+      "}",
+      "@enduml"
+    ],
+    "files": {
+      "SRC/testing.py": [
+        {
+          "class_id": "Testing::SRC/testing.py",
+          "class_name": "Testing",
+          "class_detailed_design": {
+            "class_name": "Testing",
+            "class_description": "テスト用の固定文字列を返す独立したアプリケーション層クラスです。",
+            "field_details": [],
+            "method_details": [
+              {
+                "id": "run",
+                "name": "run()",
+                "access_modifier": null,
+                "other_modifiers": [],
+                "params": [],
+                "returns": "呼び出しごとに同じ固定文字列 \"Testing\" を返します。",
+                "return_type": "str",
+                "overview": "テストを表す固定文字列を返します。",
+                "description": "このメソッドの流れは以下になります。\n1. 固定文字列 \"Testing\" を返します。",
+                "exceptions": {},
+                "dependencies": [],
+                "api_path": ""
+              }
+            ]
+          }
+        }
+      ],
+      "SRC/debugging.py": [
+        {
+          "class_id": "Debugging::SRC/debugging.py",
+          "class_name": "Debugging",
+          "class_detailed_design": {
+            "class_name": "Debugging",
+            "class_description": "デバッグを表す固定文字列を返す独立した具象クラスです。永続化や他クラスへの依存を持たず、呼び出しごとに同じ文字列を返します。",
+            "field_details": [],
+            "method_details": [
+              {
+                "id": "run",
+                "name": "run(self)",
+                "access_modifier": null,
+                "other_modifiers": [],
+                "params": [],
+                "returns": "デバッグを表す固定文字列「Debugging」。",
+                "return_type": "str",
+                "overview": "デバッグを表す固定文字列を返します。",
+                "description": "このメソッドの流れは以下になります。\n1. 固定文字列「Debugging」を返します。",
+                "exceptions": {},
+                "dependencies": [],
+                "api_path": ""
+              }
+            ]
+          }
+        }
+      ],
+      "SRC/mock_test.py": [
+        {
+          "class_id": "MockTest::SRC/mock_test.py",
+          "class_name": "MockTest",
+          "class_detailed_design": {
+            "class_name": "MockTest",
+            "class_description": "モックテストを表す固定文字列を返すアプリケーション層の具象クラスです。",
+            "field_details": [],
+            "method_details": [
+              {
+                "id": "run",
+                "name": "run(self)",
+                "access_modifier": null,
+                "other_modifiers": [],
+                "params": [],
+                "returns": "モックテストを表す固定文字列「MockTest」です。",
+                "return_type": "str",
+                "overview": "呼び出しごとにモックテストを表す固定文字列を返します。",
+                "description": "このメソッドの流れは以下になります。\n1. 固定文字列「MockTest」を返します。",
+                "exceptions": {},
+                "dependencies": [],
+                "api_path": ""
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "method_design": {
+    "files": {}
+  },
+  "interface_design": {
+    "endpoints": []
+  },
+  "folder_structure": {
+    "summaries": {
+      "SRC": "単一のアプリケーション層です。テスト、デバッグ、モックテストに対応する独立した機能を配置し、各機能は指定された固定文字列を返します。外部依存や追加の抽象化は設けません。"
+    },
+    "folder_structure": [
+      "```plaintext",
+      ".",
+      "├── - 例: SRC/",
+      "├── - 配置場所: SRC/",
+      "└── SRC/",
+      "    ├── debugging.py",
+      "    ├── mock_test.py",
+      "    └── testing.py",
+      "```"
+    ]
+  }
+}
