@@ -1,69 +1,87 @@
 {
  "items": {
   "CLS-001": {
-   "commit": null,
+   "commit": "f51dc70f8377f266fb9f10fc977d97c1f49f8786",
    "files": [
     "SRC/testing.py"
    ],
-   "state": "anchored",
+   "state": "implemented",
    "symbol": "Testing",
-   "tests": [],
-   "unit": null,
+   "tests": [
+    "tests/test_debugging.py",
+    "tests/test_testing.py"
+   ],
+   "unit": "unit_01",
    "verified": false
   },
   "CLS-001.MTH-01": {
-   "commit": null,
+   "commit": "f51dc70f8377f266fb9f10fc977d97c1f49f8786",
    "files": [
     "SRC/testing.py"
    ],
-   "state": "stub",
+   "state": "implemented",
    "symbol": "Testing.run",
-   "tests": [],
-   "unit": null,
+   "tests": [
+    "tests/test_debugging.py",
+    "tests/test_testing.py"
+   ],
+   "unit": "unit_01",
    "verified": false
   },
   "CLS-002": {
-   "commit": null,
+   "commit": "f51dc70f8377f266fb9f10fc977d97c1f49f8786",
    "files": [
     "SRC/debugging.py"
    ],
-   "state": "anchored",
+   "state": "implemented",
    "symbol": "Debugging",
-   "tests": [],
-   "unit": null,
+   "tests": [
+    "tests/test_debugging.py",
+    "tests/test_testing.py"
+   ],
+   "unit": "unit_01",
    "verified": false
   },
   "CLS-002.MTH-01": {
-   "commit": null,
+   "commit": "f51dc70f8377f266fb9f10fc977d97c1f49f8786",
    "files": [
     "SRC/debugging.py"
    ],
-   "state": "stub",
+   "state": "implemented",
    "symbol": "Debugging.run",
-   "tests": [],
-   "unit": null,
+   "tests": [
+    "tests/test_debugging.py",
+    "tests/test_testing.py"
+   ],
+   "unit": "unit_01",
    "verified": false
   },
   "CLS-003": {
-   "commit": null,
+   "commit": "f51dc70f8377f266fb9f10fc977d97c1f49f8786",
    "files": [
     "SRC/mock_test.py"
    ],
-   "state": "anchored",
+   "state": "implemented",
    "symbol": "MockTest",
-   "tests": [],
-   "unit": null,
+   "tests": [
+    "tests/test_debugging.py",
+    "tests/test_testing.py"
+   ],
+   "unit": "unit_01",
    "verified": false
   },
   "CLS-003.MTH-01": {
-   "commit": null,
+   "commit": "f51dc70f8377f266fb9f10fc977d97c1f49f8786",
    "files": [
     "SRC/mock_test.py"
    ],
-   "state": "stub",
+   "state": "implemented",
    "symbol": "MockTest.run",
-   "tests": [],
-   "unit": null,
+   "tests": [
+    "tests/test_debugging.py",
+    "tests/test_testing.py"
+   ],
+   "unit": "unit_01",
    "verified": false
   }
  },
