@@ -117,24 +117,7 @@
       "screens": 0
     },
     "best_of_n": [],
-    "assembly": {
-      "status": "done",
-      "error": null,
-      "problems": [],
-      "files_added": [
-        "start.sh"
-      ],
-      "files_removed": [
-        "mypy.ini"
-      ],
-      "stubs_implemented": [],
-      "stubs_open": [],
-      "leftover_candidates": [],
-      "verification": {
-        "ran": false,
-        "reason": "no sandbox"
-      }
-    },
+    "assembly": null,
     "kept_samples": []
   },
   "lists": {

@@ -17,14 +17,6 @@
 | screen_items | 0 | 0 | 0 | 0 | 0 |
 | screen_events | 0 | 0 | 0 | 0 | 0 |
 
-## Assembly (final unit)
-
-- status: done
-- files added: `start.sh`
-- files removed: `mypy.ini`
-- stubs implemented: none
-- verification: not run (no sandbox)
-
 ## Acceptance criteria that were not met
 
 - `unit_01`: The tests that were written from the design pass.
