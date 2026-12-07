@@ -14,4 +14,4 @@ class MockTest:
 
         戻り値: str
         """
-        raise NotImplementedError("CLS-003.MTH-01")
+        return "MockTest"
