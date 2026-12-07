@@ -1,0 +1,17 @@
+{
+ "findings": [
+  {
+   "id": "LNT-001",
+   "rule": "llm:ambiguity",
+   "severity": "high",
+   "item_ids": [
+    "CLS-001.MTH-01",
+    "CLS-002.MTH-01",
+    "CLS-003.MTH-01"
+   ],
+   "message": "The three run() methods are specified only by their signatures; their responsibilities, inputs or required object state, returned string format, and failure behavior are undefined. A programmer cannot implement the intended behavior without making design decisions.",
+   "suggestion": "Define the purpose and behavior of each run() method, including required state or dependencies, the exact return value format, and expected error behavior."
+  }
+ ],
+ "reviewed_by_model": true
+}

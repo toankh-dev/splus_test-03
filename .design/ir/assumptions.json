@@ -1,0 +1,13 @@
+[
+ {
+  "id": "ASM-001",
+  "source_refs": [
+   "lint:LNT-001"
+  ],
+  "kind": "ambiguity",
+  "item_id": "CLS-001.MTH-01",
+  "text": "The three run() methods are specified only by their signatures; their responsibilities, inputs or required object state, returned string format, and failure behavior are undefined. A programmer cannot implement the intended behavior without making design decisions. Assumed: Define the purpose and behavior of each run() method, including required state or dependencies, the exact return value format, and expected error behavior.",
+  "severity": "high",
+  "flagged_item_ids": []
+ }
+]

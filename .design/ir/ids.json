@@ -1,0 +1,10 @@
+{
+ "assumption:lint:LNT-001": "ASM-001",
+ "class:SRC/testing.py::Testing": "CLS-001",
+ "method:CLS-001:run()": "CLS-001.MTH-01",
+ "class:SRC/debugging.py::Debugging": "CLS-002",
+ "method:CLS-002:run(self)": "CLS-002.MTH-01",
+ "class:SRC/mock_test.py::MockTest": "CLS-003",
+ "method:CLS-003:run(self)": "CLS-003.MTH-01",
+ "lint:llm:ambiguity:CLS-001.MTH-01,CLS-002.MTH-01,CLS-003.MTH-01:The three run() methods are specified only by their signatures; their responsibilities, inputs or required object state, returned string format, and failure behavior are undefined. A programmer cannot implement the intended behavior without making design decisions.": "LNT-001"
+}
