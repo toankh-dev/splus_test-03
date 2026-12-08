@@ -1,0 +1,97 @@
+{
+ "classes": [
+  {
+   "id": "CLS-001",
+   "source_refs": [
+    "detailed:class_design/SRC/testing.py::Testing"
+   ],
+   "name": "Testing",
+   "file": "SRC/testing.py",
+   "description": "テスト用の固定文字列を返す独立したアプリケーション層クラスです。",
+   "fields": [],
+   "methods": [
+    {
+     "id": "CLS-001.MTH-01",
+     "source_refs": [
+      "detailed:class_design/SRC/testing.py::Testing.run"
+     ],
+     "name": "run",
+     "qualified_name": "Testing.run",
+     "params": [],
+     "return_type": "str",
+     "description": "このメソッドの流れは以下になります。\n1. 固定文字列 \"Testing\" を返します。",
+     "exceptions": {},
+     "api_path": "",
+     "access": null,
+     "modifiers": [],
+     "node_id": null
+    }
+   ],
+   "layer": null,
+   "node_id": "class::Testing"
+  },
+  {
+   "id": "CLS-002",
+   "source_refs": [
+    "detailed:class_design/SRC/debugging.py::Debugging"
+   ],
+   "name": "Debugging",
+   "file": "SRC/debugging.py",
+   "description": "デバッグを表す固定文字列を返す独立した具象クラスです。永続化や他クラスへの依存を持たず、呼び出しごとに同じ文字列を返します。",
+   "fields": [],
+   "methods": [
+    {
+     "id": "CLS-002.MTH-01",
+     "source_refs": [
+      "detailed:class_design/SRC/debugging.py::Debugging.run"
+     ],
+     "name": "run",
+     "qualified_name": "Debugging.run",
+     "params": [],
+     "return_type": "str",
+     "description": "このメソッドの流れは以下になります。\n1. 固定文字列「Debugging」を返します。",
+     "exceptions": {},
+     "api_path": "",
+     "access": null,
+     "modifiers": [],
+     "node_id": null
+    }
+   ],
+   "layer": null,
+   "node_id": "class::Debugging"
+  },
+  {
+   "id": "CLS-003",
+   "source_refs": [
+    "detailed:class_design/SRC/mock_test.py::MockTest"
+   ],
+   "name": "MockTest",
+   "file": "SRC/mock_test.py",
+   "description": "モックテストを表す固定文字列を返すアプリケーション層の具象クラスです。",
+   "fields": [],
+   "methods": [
+    {
+     "id": "CLS-003.MTH-01",
+     "source_refs": [
+      "detailed:class_design/SRC/mock_test.py::MockTest.run"
+     ],
+     "name": "run",
+     "qualified_name": "MockTest.run",
+     "params": [],
+     "return_type": "str",
+     "description": "このメソッドの流れは以下になります。\n1. 固定文字列「MockTest」を返します。",
+     "exceptions": {},
+     "api_path": "",
+     "access": null,
+     "modifiers": [],
+     "node_id": null
+    }
+   ],
+   "layer": null,
+   "node_id": "class::MockTest"
+  }
+ ],
+ "functions": [],
+ "edges": [],
+ "unresolved": false
+}
