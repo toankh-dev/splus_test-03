@@ -200,5 +200,158 @@
  },
  "integration": null,
  "wiring": null,
- "final": null
+ "final": {
+  "name": "final",
+  "kind": "final_unit",
+  "items": [],
+  "status": "pending",
+  "commit_id": null,
+  "details": {
+   "unit_kind": "final",
+   "depends_on": [],
+   "spec_markdown": "# Final unit: assemble the project\n\nLanguage `python`, framework `none`. The other units are finished (or failed); you make the project buildable, startable and clean, and you check it by running it.\n\n## Rules\n\n- Write in the project's own language and framework; everything that is run is run with the project's tools.\n- The frozen tests (checklists and the tests written from them) are never edited, weakened or deleted. If one fails because of the code, fix the code; if because of an environment problem, fix the build or run file.\n- Do not change signatures of the design (names, parameters, return types) and keep every `design-id` comment.\n- Remove only what you can show is unused (nothing imports or mentions it, no test needs it). A doubt is kept and written down as an assumption (`ASSUMPTION` comment or the README).\n- Implement a stub only if it is in the list of small stubs below (at most 10); every other open stub stays as it is.\n\n## Verification\n\nRun `SETUP_ONLY=1 bash setup.sh`, start the application with `bash start.sh` if the design has an interface, and run the frozen tests with `run_tests`.\n",
+   "plan": {
+    "id": "40d55656",
+    "created_at": "2026-12-08T04:21:21.903306Z",
+    "updated_at": "2026-12-08T04:21:21.903311Z",
+    "revision": 1,
+    "user_request": "Assemble the project: repair, build and run files, clean up, verify by running.",
+    "goal_summary": "The project installs, starts and passes its frozen tests as far as the units before made it possible; what is left is written down.",
+    "acceptance_criteria": [
+     {
+      "description": "The project installs with `SETUP_ONLY=1 bash setup.sh`.",
+      "verification": null,
+      "met": false
+     },
+     {
+      "description": "No file that nothing uses is left over from the scaffold.",
+      "verification": null,
+      "met": false
+     },
+     {
+      "description": "Every open stub is either implemented (small ones) or listed with its reason.",
+      "verification": null,
+      "met": false
+     }
+    ],
+    "context_summary": "",
+    "files_explored": [],
+    "assumptions": [],
+    "steps": [
+     {
+      "id": "final_assemble",
+      "order": 1,
+      "title": "Build the build and run files that are missing",
+      "rationale": "A project that cannot be installed and started is not finished.",
+      "target_files": [
+       "start.sh",
+       "setup.sh",
+       "README.md",
+       ".env.example",
+       "requirements.txt"
+      ],
+      "target_symbols": [],
+      "depends_on": [],
+      "risk": "low",
+      "status": "pending",
+      "expected_checks": [
+       "the manifest lists every library that the code imports (compare the imports with it), without versions that conflict",
+       "`setup.sh` installs the dependencies and is idempotent; `SETUP_ONLY=1 bash setup.sh` installs only",
+       "the README says how to set up, run and test the project",
+       "`.env.example` exists only if the code reads settings from the environment; a Dockerfile is written only if the design asks for one"
+      ],
+      "acceptance_tests": [],
+      "ui_tests": [],
+      "tests_to_run": [],
+      "requires_render": false,
+      "requires_implementation_review": true,
+      "implementation_review_result": null,
+      "attempts": 0,
+      "max_attempts": 3,
+      "completed_despite_open_critiques": false,
+      "actual_files_changed": []
+     },
+     {
+      "id": "final_cleanup",
+      "order": 2,
+      "title": "Remove what is left over, implement the small stubs",
+      "rationale": "The scaffold was written before the units; what none of them used should not stay in the project.",
+      "target_files": [],
+      "target_symbols": [],
+      "depends_on": [
+       "final_assemble"
+      ],
+      "risk": "low",
+      "status": "pending",
+      "expected_checks": [
+       "every file that was removed was unused (show how you checked); the others stay",
+       "open stubs that stay are listed in the README under 'Not implemented' with the id of the design"
+      ],
+      "acceptance_tests": [],
+      "ui_tests": [],
+      "tests_to_run": [],
+      "requires_render": false,
+      "requires_implementation_review": true,
+      "implementation_review_result": null,
+      "attempts": 0,
+      "max_attempts": 3,
+      "completed_despite_open_critiques": false,
+      "actual_files_changed": []
+     },
+     {
+      "id": "final_verify",
+      "order": 3,
+      "title": "Run the project",
+      "rationale": "The project is only done when it runs.",
+      "target_files": [
+       "start.sh",
+       "setup.sh"
+      ],
+      "target_symbols": [],
+      "depends_on": [
+       "final_cleanup"
+      ],
+      "risk": "low",
+      "status": "pending",
+      "expected_checks": [
+       "`SETUP_ONLY=1 bash setup.sh` ends with exit code 0",
+       "run the frozen tests with `run_tests` and report the result; fix the build and run files (or the code of a small stub you implemented) if the cause is there; never edit a frozen test"
+      ],
+      "acceptance_tests": [],
+      "ui_tests": [],
+      "tests_to_run": [],
+      "requires_render": false,
+      "requires_implementation_review": true,
+      "implementation_review_result": null,
+      "attempts": 0,
+      "max_attempts": 3,
+      "completed_despite_open_critiques": false,
+      "actual_files_changed": []
+     }
+    ],
+    "status": "approved",
+    "overall_risk": "low",
+    "critique_notes": [],
+    "replan_history": [],
+    "plan_verification_results": [],
+    "current_step_id": null
+   },
+   "files": [
+    "start.sh",
+    "setup.sh",
+    "README.md"
+   ],
+   "test_files": [],
+   "cyclic": false,
+   "ir_ids": [],
+   "acceptance": {},
+   "role": "screen",
+   "inputs": {
+    "open_stubs": [],
+    "leftovers": [],
+    "problems": [],
+    "pending_units": []
+   }
+  }
+ }
 }
