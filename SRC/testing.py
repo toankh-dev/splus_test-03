@@ -14,4 +14,4 @@ class Testing:
 
         戻り値: str
         """
-        raise NotImplementedError("CLS-001.MTH-01")
+        return "Testing"

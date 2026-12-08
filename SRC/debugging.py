@@ -14,4 +14,4 @@ class Debugging:
 
         戻り値: str
         """
-        raise NotImplementedError("CLS-002.MTH-01")
+        return "Debugging"
