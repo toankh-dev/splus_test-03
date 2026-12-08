@@ -1,4 +1,4 @@
-"""testing: 設計書(設計IR)から作られたスタブ。メソッドの本体は実装されていません。"""
+"""testing: 固定文字列を返すアプリケーション層クラスを提供します。"""
 from __future__ import annotations
 
 

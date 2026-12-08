@@ -1,4 +1,4 @@
-"""mock_test: 設計書(設計IR)から作られたスタブ。メソッドの本体は実装されていません。"""
+"""mock_test: モックテスト結果を固定文字列で返すクラスを提供します。"""
 from __future__ import annotations
 
 
