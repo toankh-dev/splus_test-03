@@ -1,0 +1,38 @@
+{
+ "version": 1,
+ "phases": [
+  "backend",
+  "ui"
+ ],
+ "scaffold": {
+  "done": true,
+  "gate": null,
+  "gate_failed": false,
+  "notes": [
+   "no sandbox: the gate was not run"
+  ],
+  "fix_rounds": 0,
+  "files": 12,
+  "file_hashes": {
+   "requirements.txt": "7439b332025c496595df33f6a4307e2d63633704a6c5635cb1afddfa5f4585c4",
+   "requirements-dev.txt": "0cedd295c3ac13cf96484949c987b4ec148245dd11dbb22d3d9b21472ab53eec",
+   "pytest.ini": "c993dd7bd048d7f9178a8409fedb903c828cc2ce7dcadb5987a79ed2f4bf3c98",
+   "mypy.ini": "8892fcd6df9fa856178e301aa72f0a2650ed7be7f1746d6ff5f1c9d03a8e68d9",
+   "setup.sh": "15d0004357b84a88e5f09b59dafdfda541b03d13d58448a6d934426da59a21ae",
+   "setup.ps1": "dff6fc89c4f3734ef393a4cdd55f794d62291f754529e1361c4df038371039ed",
+   ".gitignore": "27be35a83ca3fcedda92e35e6f7a96c77133a6632d38a331c94c6b8f578f86f3",
+   "README.md": "7e0307692da496e54fd667b373c02ebf04fcb6447a6f1bfa13017fcc06dfae54",
+   "SRC/testing.py": "23b6d328c8ff7ce00d8b275e34830409857eb9ebcb5150a44feb14c1f3d13b71",
+   "SRC/debugging.py": "cc505d0b2972050c1aa44619fa425c6e9fafa509126f4e3d5f12858919d8606e",
+   "SRC/mock_test.py": "2686d055a811e1f247168881622053fd7bd4be6f3b3bbc969578b3dbe6b325ca",
+   "SRC/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "wiring": null
+ },
+ "ui_plan": null,
+ "apps": null,
+ "backend": null,
+ "integration": null,
+ "wiring": null,
+ "final": null
+}

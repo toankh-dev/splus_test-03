@@ -1,0 +1,71 @@
+{
+ "items": {
+  "CLS-001": {
+   "commit": null,
+   "files": [
+    "SRC/testing.py"
+   ],
+   "state": "anchored",
+   "symbol": "Testing",
+   "tests": [],
+   "unit": null,
+   "verified": false
+  },
+  "CLS-001.MTH-01": {
+   "commit": null,
+   "files": [
+    "SRC/testing.py"
+   ],
+   "state": "stub",
+   "symbol": "Testing.run",
+   "tests": [],
+   "unit": null,
+   "verified": false
+  },
+  "CLS-002": {
+   "commit": null,
+   "files": [
+    "SRC/debugging.py"
+   ],
+   "state": "anchored",
+   "symbol": "Debugging",
+   "tests": [],
+   "unit": null,
+   "verified": false
+  },
+  "CLS-002.MTH-01": {
+   "commit": null,
+   "files": [
+    "SRC/debugging.py"
+   ],
+   "state": "stub",
+   "symbol": "Debugging.run",
+   "tests": [],
+   "unit": null,
+   "verified": false
+  },
+  "CLS-003": {
+   "commit": null,
+   "files": [
+    "SRC/mock_test.py"
+   ],
+   "state": "anchored",
+   "symbol": "MockTest",
+   "tests": [],
+   "unit": null,
+   "verified": false
+  },
+  "CLS-003.MTH-01": {
+   "commit": null,
+   "files": [
+    "SRC/mock_test.py"
+   ],
+   "state": "stub",
+   "symbol": "MockTest.run",
+   "tests": [],
+   "unit": null,
+   "verified": false
+  }
+ },
+ "version": 1
+}
