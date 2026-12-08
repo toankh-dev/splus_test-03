@@ -1,4 +1,4 @@
-"""mock_test: 設計書(設計IR)から作られたスタブ。メソッドの本体は実装されていません。"""
+"""Mock-test application component that returns its fixed status string."""
 from __future__ import annotations
 
 
