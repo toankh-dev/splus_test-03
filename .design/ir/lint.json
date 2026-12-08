@@ -1,0 +1,17 @@
+{
+ "findings": [
+  {
+   "id": "LNT-001",
+   "rule": "llm:ambiguity",
+   "severity": "high",
+   "item_ids": [
+    "CLS-001.MTH-01",
+    "CLS-002.MTH-01",
+    "CLS-003.MTH-01"
+   ],
+   "message": "The three run() methods only specify that they return a string; their purpose, inputs, processing, and required result are not defined. A programmer cannot determine what Testing, Debugging, or MockTest should execute or what string each method must return.",
+   "suggestion": "Specify the behavior and expected result of each run() method, including what it executes, how it handles failures, and the format and meaning of its returned string."
+  }
+ ],
+ "reviewed_by_model": true
+}

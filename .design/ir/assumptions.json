@@ -1,0 +1,13 @@
+[
+ {
+  "id": "ASM-001",
+  "source_refs": [
+   "lint:LNT-001"
+  ],
+  "kind": "ambiguity",
+  "item_id": "CLS-001.MTH-01",
+  "text": "The three run() methods only specify that they return a string; their purpose, inputs, processing, and required result are not defined. A programmer cannot determine what Testing, Debugging, or MockTest should execute or what string each method must return. Assumed: Specify the behavior and expected result of each run() method, including what it executes, how it handles failures, and the format and meaning of its returned string.",
+  "severity": "high",
+  "flagged_item_ids": []
+ }
+]
