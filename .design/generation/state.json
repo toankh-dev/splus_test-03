@@ -47,8 +47,8 @@
      "class::Debugging",
      "class::MockTest"
     ],
-    "status": "pending",
-    "commit_id": null,
+    "status": "done",
+    "commit_id": "6ba634832e75565ca0579c7db5ea68adb3522b3d",
     "details": {
      "unit_kind": "backend",
      "depends_on": [],
@@ -177,7 +177,23 @@
       "CLS-003"
      ],
      "acceptance": {},
-     "role": "screen"
+     "role": "screen",
+     "evidence": {
+      "unit": "unit_01",
+      "steps": 1,
+      "steps_approved": 1,
+      "executed": false,
+      "checks_passed": 5,
+      "checks_failed": 0,
+      "checks_blocked": 4,
+      "executed_passed": 0,
+      "open_critiques": [],
+      "completed_despite_critiques": false,
+      "unmet_criteria": [
+       "The tests that were written from the design pass."
+      ],
+      "verified": false
+     }
     }
    }
   ]
