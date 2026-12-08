@@ -351,6 +351,22 @@
     "leftovers": [],
     "problems": [],
     "pending_units": []
+   },
+   "assembly": {
+    "status": "done",
+    "error": null,
+    "problems": [],
+    "files_added": [
+     "start.sh"
+    ],
+    "files_removed": [],
+    "stubs_implemented": [],
+    "stubs_open": [],
+    "leftover_candidates": [],
+    "verification": {
+     "ran": false,
+     "reason": "no sandbox"
+    }
    }
   }
  }
