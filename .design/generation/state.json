@@ -31,7 +31,157 @@
  },
  "ui_plan": null,
  "apps": null,
- "backend": null,
+ "backend": {
+  "nodes": [
+   "class::Testing",
+   "class::Debugging",
+   "class::MockTest"
+  ],
+  "edges": [],
+  "units": [
+   {
+    "name": "unit_01",
+    "kind": "backend_unit",
+    "items": [
+     "class::Testing",
+     "class::Debugging",
+     "class::MockTest"
+    ],
+    "status": "pending",
+    "commit_id": null,
+    "details": {
+     "unit_kind": "backend",
+     "depends_on": [],
+     "spec_markdown": "This unit of the code base consists of the following classes: Testing, Debugging, MockTest\nAnd of the following functions (not part of a class): (none).\nThe ids are those of the design IR (`read_design_ir` reads an item by its id).\n\n<design>\n### `CLS-001` class `Testing` in `SRC/testing.py`\nテスト用の固定文字列を返す独立したアプリケーション層クラスです。\nMethods (use these names, parameters and return types exactly):\n- `CLS-001.MTH-01` `run() -> str`\n  このメソッドの流れは以下になります。\n1. 固定文字列 \"Testing\" を返します。\n\n### `CLS-002` class `Debugging` in `SRC/debugging.py`\nデバッグを表す固定文字列を返す独立した具象クラスです。永続化や他クラスへの依存を持たず、呼び出しごとに同じ文字列を返します。\nMethods (use these names, parameters and return types exactly):\n- `CLS-002.MTH-01` `run() -> str`\n  このメソッドの流れは以下になります。\n1. 固定文字列「Debugging」を返します。\n\n### `CLS-003` class `MockTest` in `SRC/mock_test.py`\nモックテストを表す固定文字列を返すアプリケーション層の具象クラスです。\nMethods (use these names, parameters and return types exactly):\n- `CLS-003.MTH-01` `run() -> str`\n  このメソッドの流れは以下になります。\n1. 固定文字列「MockTest」を返します。\n</design>\n\n<environment>\n- language: python\n- install: `pip install -r requirements.txt`\n- test: `pytest`\n- Modules, functions, variables and files: snake_case. Classes: PascalCase. Constants: UPPER_SNAKE_CASE.\n- A test of `src/a.py` is `tests/test_a.py`, its functions are `test_<what is tested>`.\n</environment>\n\n実装にあたっては、以下の点に注意してください：\n* 今まで利用されているフレームワークやライブラリを使い続け、新しいライブラリの導入を最低限に抑えてください。\n* 新しいライブラリを導入する場合は、言語に適切な環境整理ファイルにライブラリを登録してください。（Pythonの場合はrequirements.txt、NodeJSの場合はpackage.json、COBOLの場合はMakefile（`-l` でライブラリを指定）など）\n* クラス設計に基づいて、クラスのフィールドとメソッドを正確に実装してください。\n* クラスの実装を分かりやすくして保守性や可読性を上げるために、プライベートメソッドを追加しても問題ないですが、必ず設計書に書いてある仕様のみを実装してください。\n* 実装するクラスは他のコードとの互換性と一貫性を持たせるように実装を行ってください。\n* コード中のコメントとdocstring（インラインコメント、ブロックコメント、JSDocやJavadocなどのドキュメンテーションコメントを含む）は、すべて日本語で記述してください。識別子やコード自体は英語のままにしてください。\n* Make sure you follow best practices and coding standards for the programming language being used.\n* You have to implement every single class and method given in the requested class list and cannot skip a single one of them.\n* Code always has to be complete and ready to run without errors. It cannot be abbreviated or partial.\n* Names, parameters and return types of the classes and methods that you implement are given by the design and have to be used exactly as designed. Do the same for everything listed under \"Interfaces that you use\": do not rename, add or remove parameters, and do not assume that other methods exist.\n\n<tests>\nThe plan has a step that writes the tests of this unit first, from the design, into: tests/test_debugging.py, tests/test_testing.py\n</tests>",
+     "plan": {
+      "id": "41b260de",
+      "created_at": "2026-12-08T04:19:21.515629Z",
+      "updated_at": "2026-12-08T04:19:21.515642Z",
+      "revision": 1,
+      "user_request": "Implement the unit unit_01 of the design.",
+      "goal_summary": "The classes and functions Testing, Debugging, MockTest are implemented as designed, with tests.",
+      "acceptance_criteria": [
+       {
+        "description": "Every class and function of the unit exists with the name and the signature of the design.",
+        "verification": null,
+        "met": false
+       },
+       {
+        "description": "The tests that were written from the design pass.",
+        "verification": null,
+        "met": false
+       }
+      ],
+      "context_summary": "",
+      "files_explored": [],
+      "assumptions": [],
+      "steps": [
+       {
+        "id": "unit_01_tests",
+        "order": 1,
+        "title": "Write the tests of the unit from the design",
+        "rationale": "The design says what every method does. Tests written from it, before the code, test the design and not the code that is written afterwards. They stay in the repository as its tests. The classes and functions of the unit that the design puts into test files are part of the tests: this step implements them.",
+        "target_files": [
+         "tests/test_debugging.py",
+         "tests/test_testing.py",
+         "SRC/mock_test.py"
+        ],
+        "target_symbols": [
+         "MockTest"
+        ],
+        "depends_on": [],
+        "risk": "low",
+        "status": "pending",
+        "expected_checks": [
+         "the test files are syntactically valid (the write tool checks it)",
+         "every designed method of the unit has at least one test for its normal behavior and one for the error or edge case that the design mentions",
+         "the tests come from the design only: they are expected to fail until the implementation exists (they are not run in this step), and they are never weakened to make them pass",
+         "the target symbols (MockTest) are test doubles in test files: implement each one completely, with the name, the parameters and the return type of the design, in the file where it is defined. No placeholder body (`NOT_IMPLEMENTED`, `NotImplementedError`, `pass`) remains for them: the implementation step may not edit test files, so nobody else does it"
+        ],
+        "acceptance_tests": [],
+        "ui_tests": [],
+        "tests_to_run": [],
+        "requires_render": false,
+        "requires_implementation_review": false,
+        "implementation_review_result": null,
+        "attempts": 0,
+        "max_attempts": 3,
+        "completed_despite_open_critiques": false,
+        "actual_files_changed": []
+       },
+       {
+        "id": "unit_01_implement",
+        "order": 2,
+        "title": "Implement the classes and functions of the unit",
+        "rationale": "Every designed class and function of the unit has to exist, complete, with the signature of the design, and the tests that were written from the design have to pass.",
+        "target_files": [
+         "SRC/debugging.py",
+         "SRC/testing.py"
+        ],
+        "target_symbols": [
+         "Testing",
+         "Debugging"
+        ],
+        "depends_on": [
+         "unit_01_tests"
+        ],
+        "risk": "low",
+        "status": "pending",
+        "expected_checks": [
+         "every file of the unit compiles/imports without error (a syntax check or the import of the module, run in the sandbox if there is one)",
+         "contract check, for every class and function of the unit: it is defined in the file that the design names, with the name, the parameters and the return type of the design (look at the code, do not assume)",
+         "run the tests tests/test_debugging.py, tests/test_testing.py, SRC/mock_test.py with `run_tests` (pytest); report each failing test with its error. A test that fails is fixed in the implementation, never by editing the test",
+         "no placeholder bodies (`pass`, `TODO`, `NotImplementedError`, `throw new Error(\"NOT_IMPLEMENTED: ...\")`, `DISPLAY \"NOT_IMPLEMENTED: ...\"`, empty functions) remain for the target symbols of this step",
+         "only the target symbols are judged: other classes and functions in the same files belong to other units of the run and keep their placeholder bodies; they are neither implemented here nor a defect of this step"
+        ],
+        "acceptance_tests": [
+         "tests/test_debugging.py",
+         "tests/test_testing.py",
+         "SRC/mock_test.py"
+        ],
+        "ui_tests": [],
+        "tests_to_run": [
+         "tests/test_debugging.py",
+         "tests/test_testing.py",
+         "SRC/mock_test.py"
+        ],
+        "requires_render": false,
+        "requires_implementation_review": true,
+        "implementation_review_result": null,
+        "attempts": 0,
+        "max_attempts": 3,
+        "completed_despite_open_critiques": false,
+        "actual_files_changed": []
+       }
+      ],
+      "status": "approved",
+      "overall_risk": "low",
+      "critique_notes": [],
+      "replan_history": [],
+      "plan_verification_results": [],
+      "current_step_id": null
+     },
+     "files": [
+      "SRC/debugging.py",
+      "SRC/mock_test.py",
+      "SRC/testing.py"
+     ],
+     "test_files": [
+      "tests/test_debugging.py",
+      "tests/test_testing.py"
+     ],
+     "cyclic": false,
+     "ir_ids": [
+      "CLS-001",
+      "CLS-002",
+      "CLS-003"
+     ],
+     "acceptance": {},
+     "role": "screen"
+    }
+   }
+  ]
+ },
  "integration": null,
  "wiring": null,
  "final": null
