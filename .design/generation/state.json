@@ -204,8 +204,8 @@
   "name": "final",
   "kind": "final_unit",
   "items": [],
-  "status": "pending",
-  "commit_id": null,
+  "status": "done",
+  "commit_id": "f7bf9ba20131de9f82fa8876b088049ce45e919e",
   "details": {
    "unit_kind": "final",
    "depends_on": [],
@@ -367,6 +367,22 @@
      "ran": false,
      "reason": "no sandbox"
     }
+   },
+   "evidence": {
+    "unit": "final",
+    "steps": 3,
+    "steps_approved": 3,
+    "executed": false,
+    "checks_passed": 12,
+    "checks_failed": 0,
+    "checks_blocked": 4,
+    "executed_passed": 0,
+    "open_critiques": [],
+    "completed_despite_critiques": false,
+    "unmet_criteria": [
+     "The project installs with `SETUP_ONLY=1 bash setup.sh`."
+    ],
+    "verified": false
    }
   }
  }
